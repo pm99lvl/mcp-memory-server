@@ -1,0 +1,21 @@
+{
+  "name": "mcp-memory-server",
+  "version": "1.0.0",
+  "description": "Tiny self-hosted HTTP memory server — a shared Markdown memory store accessible from multiple machines.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "memory",
+    "markdown",
+    "self-hosted"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.0",
+    "express": "^5.0.0"
+  }
+}
